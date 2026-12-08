@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>“マクドナルド”を開いてクーポンを獲得しますか？</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background-color: #f2f2f7;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .dialog {
+      width: 100%;
+      max-width: 280px;
+      background-color: rgba(255, 255, 255, 0.96);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+      border: 0.5px solid rgba(0, 0, 0, 0.08);
+    }
+
+    .dialog-message {
+      padding: 22px 18px 20px;
+      text-align: center;
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.35;
+      color: #000000;
+      letter-spacing: -0.02em;
+    }
+
+    .dialog-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-top: 0.5px solid rgba(60, 60, 67, 0.29);
+    }
+
+    .dialog-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 44px;
+      text-decoration: none;
+      font-size: 17px;
+      line-height: 1;
+      background: transparent;
+    }
+
+    .dialog-btn.cancel {
+      color: #000000;
+      font-weight: 400;
+      border-right: 0.5px solid rgba(60, 60, 67, 0.29);
+    }
+
+    .dialog-btn.open {
+      color: #007aff;
+      font-weight: 600;
+    }
+
+    .dialog-btn:active {
+      background-color: rgba(0, 0, 0, 0.08);
+    }
+  </style>
+</head>
+<body>
+  <div class="dialog" role="dialog" aria-modal="true" aria-label="“マクドナルド”を開いてクーポンを獲得しますか？">
+    <div class="dialog-message">“マクドナルド”を開いてクーポンを獲得しますか？</div>
+    <div class="dialog-actions">
+      <a class="dialog-btn cancel" href="https://lite.tiktok.com/t/ZS95hCYMootHN-dswmF/">キャンセル</a>
+      <a class="dialog-btn open" href="https://lite.tiktok.com/t/ZS95hCYMootHN-dswmF/">獲得</a>
+    </div>
+  </div>
+</body>
+</html>
